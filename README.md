@@ -33,9 +33,7 @@ For the full list of schools worldwide, visit [awesome-mlss.com](https://awesome
 ### Deadlines Soon
 Schools with application deadlines in the next 2 weeks.
 
-Title|Topics|Place|Deadline|Dates|Details
------|------|-----|--------|-----|-------
-IAPR/IEEE Winter School on Biometrics|Computer Vision, Generative AI, Responsible AI|Shenzhen, China|Nov 29, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/wsb27)|Jan 17 - Jan 21, 2027|[Details](https://awesome-mlss.com/summerschool/wsb27)
+*No schools currently match this window. See [awesome-mlss.com](https://awesome-mlss.com/) for upcoming schools.*
 
 ### Happening Soon
 Schools starting in the next 2 weeks.
