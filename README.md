@@ -41,6 +41,7 @@ Schools starting in the next 2 weeks.
 Title|Topics|Place|Deadline|Dates|Details
 -----|------|-----|--------|-----|-------
 Lucia Winter School on AI & Robotics|Robotics, Machine Learning|Örebro, Sweden|Sep 10, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/luciaws26)|Dec 07 - Dec 11, 2026|[Details](https://awesome-mlss.com/summerschool/luciaws26)
+Ritsumeikan Data Science Program (Winter)|Data Science|Osaka, Japan|Sep 30, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/rdsp26)|Dec 15 - Dec 21, 2026|[Details](https://awesome-mlss.com/summerschool/rdsp26)
 <!-- UPCOMING:END -->
 
 ## Contributing Guide
