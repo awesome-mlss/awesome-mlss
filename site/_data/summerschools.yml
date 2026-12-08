@@ -2525,3 +2525,60 @@
   location:
     latitude: 48.706615
     longitude: 2.177096
+
+- title: "Oxford Machine Learning Summer School (OxML): Foundation Models"
+  year: 2027
+  id: oxml_fm27
+  full_name: "Oxford Machine Learning Summer School (OxML) 2027: Foundation Models - Fundamentals & Applications"
+  link: "https://www.oxfordml.school/2027/foundation-models"
+  deadline: TBA
+  timezone: "Europe/London"
+  place: "Online"
+  date: "June 3 - June 4 & June 10 - June 11, 2027"
+  start: 2027-06-03
+  end: 2027-06-11
+  sub: ['ML', 'GenAI', 'NLP', 'Theory']
+  note: "Online only (two two-day blocks: 3-4 & 10-11 June 2027). Registration open at https://www.oxfordml.school/2027/register. Fees (excl. VAT): £200 full-time students (academic reference required), £400 standard. Comprehensive online pass (all 3 OxML 2027 programmes): £400 student / £800 standard; full pass with Oxford: £1,000 student / £1,700 standard."
+  email: "contact@oxfordml.school"
+  description: "Foundation Models: Fundamentals & Applications is part of OxML 2027, organised by AI for Global Goals (running since 2020). Designed for graduate students, researchers, engineers and technical leaders, the programme covers the theory of how foundation models are built, trained and evaluated, then applied to finance, music and robotics. Participants who complete the programme receive an electronic certificate from AI for Global Goals."
+  series: "Oxford Machine Learning Summer School (OxML)"
+
+- title: "Oxford Machine Learning Summer School (OxML): Biomedical AI"
+  year: 2027
+  id: oxml_bio27
+  full_name: "Oxford Machine Learning Summer School (OxML) 2027: Biomedical AI - Health, Biology & Discovery"
+  link: "https://www.oxfordml.school/2027/biomedical-ai"
+  deadline: TBA
+  timezone: "Europe/London"
+  place: "Oxford, UK & Online"
+  date: "August 10 - August 12, 2027"
+  start: 2027-08-10
+  end: 2027-08-12
+  sub: ['ML', 'Health', 'Bio', 'ML4Science']
+  note: "In person at the Mathematical Institute, Oxford, or live online. Registration open at https://www.oxfordml.school/2027/register. Fees (excl. VAT): Online £200 full-time students / £400 standard; Oxford + Online £550 full-time students / £1,100 standard (academic reference required for student rate). Comprehensive passes for all 3 OxML 2027 programmes: £400/£800 online, £1,000/£1,700 with Oxford."
+  email: "contact@oxfordml.school"
+  description: "Biomedical AI: Health, Biology & Discovery is part of OxML 2027, organised by AI for Global Goals (running since 2020). Designed for graduate students, researchers, engineers and scientific leaders, the programme covers clinical data, genomics and proteins through to molecular design, and how predictions are validated experimentally. Participants who complete the programme receive an electronic certificate from AI for Global Goals."
+  location:
+    latitude: 51.7595
+    longitude: -1.2627
+  series: "Oxford Machine Learning Summer School (OxML)"
+
+- title: "Oxford Machine Learning Summer School (OxML): Frontier AI"
+  year: 2027
+  id: oxml_frontier27
+  full_name: "Oxford Machine Learning Summer School (OxML) 2027: Frontier AI - Learning, Reasoning, Agency & Self-Improvement"
+  link: "https://www.oxfordml.school/2027/frontier-ai"
+  deadline: TBA
+  timezone: "Europe/London"
+  place: "Oxford, UK & Online"
+  date: "August 13 - August 15, 2027"
+  start: 2027-08-13
+  end: 2027-08-15
+  sub: ['ML', 'GenAI', 'RL', 'Theory']
+  note: "In person at the Mathematical Institute, Oxford, or live online. Registration open at https://www.oxfordml.school/2027/register. Fees (excl. VAT): Online £200 full-time students / £400 standard; Oxford + Online £550 full-time students / £1,100 standard (academic reference required for student rate). Comprehensive passes for all 3 OxML 2027 programmes: £400/£800 online, £1,000/£1,700 with Oxford."
+  email: "contact@oxfordml.school"
+  description: "Frontier AI: Learning, Reasoning, Agency & Self-Improvement is part of OxML 2027, organised by AI for Global Goals (running since 2020). Designed for graduate students, researchers, engineers and technical leaders, the programme covers learning, reasoning, agency and self-improvement at research level, along with the engineering behind reliable AI systems. Participants who complete the programme receive an electronic certificate from AI for Global Goals."
+  location:
+    latitude: 51.7595
+    longitude: -1.2627
+  series: "Oxford Machine Learning Summer School (OxML)"
