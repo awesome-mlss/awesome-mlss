@@ -40,7 +40,6 @@ Schools starting in the next 2 weeks.
 
 Title|Topics|Place|Deadline|Dates|Details
 -----|------|-----|--------|-----|-------
-Ritsumeikan Data Science Program (Winter)|Data Science|Osaka, Japan|Sep 30, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/rdsp26)|Dec 15 - Dec 21, 2026|[Details](https://awesome-mlss.com/summerschool/rdsp26)
 Annual Nepal AI School (ANAIS)|Machine Learning, Generative AI, Knowledge Representation|Kathmandu, Nepal|Nov 15, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/anais26)|Dec 28 - Jan 07, 2027|[Details](https://awesome-mlss.com/summerschool/anais26)
 <!-- UPCOMING:END -->
 
