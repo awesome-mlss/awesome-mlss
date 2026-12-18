@@ -10,7 +10,7 @@
   start: 2026-12-28
   end: 2027-01-07
   sub: ['ML', 'GenAI', 'KR']
-  note: "Deadlines: October 10, 2026 (international scholarship applications), November 15, 2026 (international applications without scholarship), November 20, 2026 (applicants residing in Nepal, extended). Limited full or partial registration fee waivers available. International scholarship decisions on a rolling basis from October 15, 2026. Follow updates on LinkedIn: https://www.linkedin.com/showcase/annual-nepal-ai-school-anais/"
+  note: "Deadlines: October 10, 2026 (international scholarship applications), November 15, 2026 (international applications without scholarship), November 25, 2026 (applicants residing in Nepal, extended). Limited full or partial registration fee waivers available. International scholarship decisions on a rolling basis from October 15, 2026. Follow updates on LinkedIn: https://www.linkedin.com/showcase/annual-nepal-ai-school-anais/"
   email: "anais@naamii.org.np"
   description: "The 7th Annual Nepal AI School (ANAIS) is organized by NAAMII (Nepal Applied Mathematics and Informatics Institute for Research) and held at Kathmandu World School, Suryabinayak, Bhaktapur. The 11-day in-person program includes 10 days of lectures, hands-on labs, poster presentations and project sessions, plus a day of hiking in the Kathmandu Valley, with over 200 participants and 20 experts from Nepal and around the world. Topics include foundational machine learning, geometric deep learning, neuro-symbolic AI, world models, generative modelling, and AI for society and industry."
   image: "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72tP_TZZ5Plsb5declDVusgHtbXMOMAa0e41FN4rmPZA3ZLa8jBSPzNjaiz0szg2OOMo0_NO-1BZph0dee6Ul29KGJzOCyMOKguN0Xj7Jsy1HbLNoiVUCtJ4W0TrZuF9TY2YRt0bFuj7lQsZg5ZKv480ITRuKdpg8gTjrbf8lf6JSjCo3cTssPBcbJVY6030YBkBtsTIAhqBMWE5PjY4w6ln8ZFTUctAXWOrP_IMxBQ=w1280"
@@ -2506,10 +2506,10 @@
   description: "Online course on deep learning for natural language processing by the Ixa NLP group and the HiTZ research centre of the University of the Basque Country (UPV/EHU)."
   series: "Deep Learning For Natural Language Processing"
 
-- title: "DeMythif.AI Winter School 2027"
+- title: "DeMythif.AI Winter School"
   year: 2027
   id: dmws27
-  full_name: "DeMythif.AI Winter School 2027"
+  full_name: "DeMythif.AI Winter School"
   link: "https://www.dataia.eu/index.php/en/formations/demythifai-winter-school-2027"
   deadline: "2026-11-25 23:59:59"
   timezone: "Europe/Paris"
@@ -2519,7 +2519,7 @@
   end: 2027-03-05
   sub: ['ML', 'ML4Science', 'Theory', 'EML']
   email: "demythifai-contact@inria.fr"
-  note: "Applications are open until November 25, 2026. An application fee applies to participants from outside Université Paris-Saclay; the amount depends on their status. About 50 to 60 places, shared between DeMythif.AI fellows and selected applicants."
+  note: "Round 1 closed Nov 25th; Round 2 opens Jan 4th, 2027. Post-acceptance registration fee (100 EUR PhD, 200 EUR postdoc, 500 EUR industry; waived for Université Paris-Saclay, 10 scholarships). About 50 to 60 places."
   description: "Are you a doctoral student, postdoctoral researcher, engineer, or industry researcher working in the field of AI or applying it to your own field? Join the DeMythif.AI Winter School, which will be held March 1–5, 2027, at the Institut Pascal, Université Paris-Saclay. This winter school is organized by DeMythif.AI, a doctoral program at the DataIA Institute co-funded by the European Union under the Marie Skłodowska-Curie Actions."
   image: "https://www.dataia.eu/sites/default/files/2026-09/1.jpg"
   location:
@@ -2550,14 +2550,14 @@
   id: fomo27
   full_name: "ELLIS Winter School on Foundation Models (FoMo 2027)"
   link: "https://ivi.fnwi.uva.nl/ellis/events/winter-school-on-foundation-models-fomo-2027/"
-  deadline: "2026-12-01 23:59:59"
+  deadline: "2026-12-20 23:59:59"
   timezone: "Europe/Amsterdam"
   place: "Amsterdam, Netherlands"
   date: "March 9 - March 12, 2027"
   start: 2027-03-09
   end: 2027-03-12
   sub: ['GenAI', 'ML', 'NLP', 'CV']
-  note: "Fee: 370 EUR for students, 650 EUR for professionals. Selected participants announced Dec 4th."
+  note: "Fee: 370 EUR for students, 650 EUR for professionals (15 student fee waivers). Selected participants announced Dec 30th to Jan 8th."
   email: "ellisinfo-science@uva.nl"
   description: "Four-day winter school on foundation models by the ELLIS Unit Amsterdam, with keynotes, a poster session, a panel and industry sessions."
   location:
@@ -2661,25 +2661,6 @@
     longitude: 20.307
   series: "Umeå Winter School on Responsible AI"
 
-- title: "LMH Oxford: AI and Machine Learning - Theory and Practice"
-  year: 2027
-  id: lmh_aiml_tp27
-  full_name: "Artificial Intelligence and Machine Learning: Theory and Practice (LMH Oxford Summer Programmes 2027)"
-  link: "https://www.lmh.ox.ac.uk/artificial-intelligence-and-machine-learning-theory-and-practice"
-  deadline: "2027-05-03 23:59:59"
-  timezone: "Europe/London"
-  place: "Oxford, UK"
-  date: "June 28 - July 16, 2027"
-  start: 2027-06-28
-  end: 2027-07-16
-  sub: ['ML', 'CV', 'NLP']
-  note: "Also offered in Session 2 (Jul 19th - Aug 6th) and Session 3 (Aug 9th - 27th). Residential or online. Rolling admissions; 25% and 50% fee scholarships."
-  email: "vacation.programmes@lmh.ox.ac.uk"
-  description: "Three-week course at Lady Margaret Hall, University of Oxford, covering Python, supervised learning, neural networks, CNNs and the basics of NLP."
-  location:
-    latitude: 51.7647
-    longitude: -1.2542
-
 - title: "European Winter School on MLIR"
   year: 2027
   id: mlir27
@@ -2699,31 +2680,11 @@
     longitude: 6.8694
   series: "MLIR School"
 
-- title: "IAISS 2027 – International Artificial Intelligence Summer School"
-  year: 2027
-  id: iaiss_2027
-  full_name: "8th International Artificial Intelligence Summer School (IAISS 2027)"
-  link: "https://2027.iaiss.cc/"
-  deadline: "2027-04-15 23:59:59"
-  timezone: "Etc/GMT+12"
-  place: "Castiglione della Pescaia, Tuscany, Italy"
-  date: "September 19 - September 23, 2027"
-  start: 2027-09-19
-  end: 2027-09-23
-  sub: ['ML', 'GenAI']
-  note: "Early registration and talk/poster submissions until Apr 15th AoE; late registration until Jul 31st. Participants must book the Riva del Sole Resort by Jun 23rd."
-  email: "iaiss@icas.cc"
-  description: "Five-day residential school on reasoning and foundation models, with lectures and participant talks and posters."
-  location:
-    latitude: 42.7637
-    longitude: 10.8753
-  series: "International Artificial Intelligence Summer School"
-
 - title: "UK Robotics Summer School"
   year: 2027
   id: uk_robotics_ss27
   full_name: "UK Robotics Summer School 2027"
-  link: "https://ukrss.site.hw.ac.uk/"
+  link: "https://thenationalrobotarium.com/industry/robotics-training-development/robotics-summer-school-2027/"
   deadline: TBA
   timezone: "Europe/London"
   place: "Edinburgh, United Kingdom"
@@ -2731,7 +2692,7 @@
   start: 2027-06-21
   end: 2027-06-25
   sub: ['RO']
-  note: "Registration opens towards the end of 2026. For Master's students and above, and industry practitioners."
+  note: "Registration open via Eventbrite. For Master's students and above, and industry practitioners."
   description: "Five days of lectures, tutorials and industry talks on robotics, organized by the Edinburgh Centre for Robotics and the National Robotarium."
   location:
     latitude: 55.9128
@@ -2756,44 +2717,6 @@
     latitude: 33.5617
     longitude: -111.5359
   series: "Winter School on Emerging Technologies"
-
-- title: "Oxford Machine Learning School (OxML): Biomedical AI"
-  year: 2027
-  id: oxml_biomed27
-  full_name: "Oxford Machine Learning School (OxML 2027): Biomedical AI"
-  link: "https://www.oxfordml.school/2027/biomedical-ai"
-  deadline: TBA
-  timezone: "Europe/London"
-  place: "Oxford, United Kingdom & Online"
-  date: "August 10 - August 12, 2027"
-  start: 2027-08-10
-  end: 2027-08-12
-  sub: ['ML', 'Health', 'Bio']
-  note: "In Oxford with online access, or online only. Registration open, no deadline published."
-  description: "Three-day OxML programme on AI for clinical data, genomics, proteins and molecular design."
-  location:
-    latitude: 51.752
-    longitude: -1.2577
-  series: "Oxford Machine Learning Summer School"
-
-- title: "Oxford Machine Learning School (OxML): Frontier AI"
-  year: 2027
-  id: oxml_frontier27
-  full_name: "Oxford Machine Learning School (OxML 2027): Frontier AI"
-  link: "https://www.oxfordml.school/2027/frontier-ai"
-  deadline: TBA
-  timezone: "Europe/London"
-  place: "Oxford, United Kingdom & Online"
-  date: "August 13 - August 15, 2027"
-  start: 2027-08-13
-  end: 2027-08-15
-  sub: ['ML', 'RL', 'GenAI']
-  note: "In Oxford with online access, or online only. Registration open, no deadline published."
-  description: "Three-day OxML programme on reasoning models, post-training and RL, agents and tool use, and continual learning."
-  location:
-    latitude: 51.752
-    longitude: -1.2577
-  series: "Oxford Machine Learning Summer School"
 
 - title: "SPECIES Summer School"
   year: 2027
@@ -2827,7 +2750,7 @@
   start: 2027-07-25
   end: 2027-07-30
   sub: ['ML', 'RO']
-  note: "Applications open in January; decisions by Mar 22nd. Venue near Dresden not yet announced."
+  note: "Applications open in January; decisions by Mar 22nd. Venue: Jugendgästehaus Liebethal near Dresden."
   email: "tspss@lasr.org"
   description: "Summer school on touch sensing and machine learning for touch data, organized by Robot Learning e.V. with the LASR group at TU Dresden."
   location:
@@ -2854,25 +2777,6 @@
     longitude: 26.7254
   series: "European Summer School in Logic, Language and Information (ESSLLI)"
 
-- title: "LMH Oxford: Advanced AI - Computer Vision"
-  year: 2027
-  id: lmh_cv27
-  full_name: "Advanced Artificial Intelligence and Machine Learning: Computer Vision (LMH Oxford Summer Programmes 2027)"
-  link: "https://www.lmh.ox.ac.uk/advanced-artificial-intelligence-and-machine-learning-computer-vision"
-  deadline: "2027-05-03 23:59:59"
-  timezone: "Europe/London"
-  place: "Oxford, UK"
-  date: "July 19 - August 6, 2027"
-  start: 2027-07-19
-  end: 2027-08-06
-  sub: ['ML', 'CV', 'GenAI']
-  note: "Residential or online. Rolling admissions; 25% and 50% fee scholarships."
-  email: "vacation.programmes@lmh.ox.ac.uk"
-  description: "Three-week course at Lady Margaret Hall, University of Oxford, on computer vision with deep learning, GANs, diffusion models, vision transformers and 3D representations."
-  location:
-    latitude: 51.7647
-    longitude: -1.2542
-
 - title: "School on Analytical Connectionism"
   year: 2027
   id: ac27
@@ -2893,65 +2797,6 @@
     longitude: -71.0578
   series: "School on Analytical Connectionism"
 
-- title: "BAI Summer School on AI Agents and Agentic Systems"
-  year: 2027
-  id: bai27
-  full_name: "BAI Summer School 2027: Agentic Systems in Banking & Finance"
-  link: "https://www.baieurope.com/summer-school-2027"
-  deadline: "2027-04-15 23:59:59"
-  timezone: "Europe/Paris"
-  place: "Anglet, France"
-  date: "July 1 - July 10, 2027"
-  start: 2027-07-01
-  end: 2027-07-10
-  sub: ['ML', 'GenAI', 'EconAI']
-  note: "Fee about 1.8k EUR, accommodation and travel not included; early-bird discount before Feb 15th. 4 ECTS through ZHAW."
-  email: "info@baieurope.com"
-  description: "Ten-day program by the Business Analytics Institute with ZHAW School of Management and Law on agentic AI systems in banking and finance."
-  location:
-    latitude: 43.4853
-    longitude: -1.5161
-  series: "BAI Summer School on AI Agents and Agentic Systems"
-
-- title: "AICES – International School on Human-AI Collaboration in the Era of Agentic AI"
-  year: 2027
-  id: aices27
-  full_name: "2nd International School on Human-AI Collaboration in the Era of Agentic AI (AICES 2027)"
-  link: "https://aices.irdta.eu/2027/"
-  deadline: "2027-04-30 23:59:59"
-  timezone: "Europe/Madrid"
-  place: "Bilbao, Spain"
-  date: "May 3 - May 6, 2027"
-  start: 2027-05-03
-  end: 2027-05-06
-  sub: ['RAI', 'HCI', 'CogSci']
-  note: "Open registration, first come first served. Fees rise in steps from 370 EUR to 640 EUR (until Apr 30th); same fee for online participation."
-  description: "School by IRDTA and the University of Deusto on human-AI collaboration with agentic AI, covering trust, human oversight, ethics and regulation."
-  location:
-    latitude: 43.2714
-    longitude: -2.9387
-  series: "AIces – International School on the Cognitive, Ethical, and Societal Dimensions of AI"
-
-- title: "Advanced Course on Data Science & Machine Learning"
-  year: 2027
-  id: acdl27
-  full_name: "10th Advanced Course on Data Science & Machine Learning (ACDL 2027)"
-  link: "https://acdl2027.icas.events/"
-  deadline: "2027-02-23 23:59:59"
-  timezone: "Etc/GMT+12"
-  place: "Castiglione della Pescaia, Tuscany, Italy"
-  date: "June 7 - June 11, 2027"
-  start: 2027-06-07
-  end: 2027-06-11
-  sub: ['ML', 'DS', 'GenAI']
-  note: "Early registration closes Feb 23rd. Participants must book the venue hotel by Apr 23rd. Limited to 250 participants."
-  email: "acdl@icas.cc"
-  description: "Five-day residential course with lectures and tutorials on deep learning, generative and agentic AI, and data science."
-  location:
-    latitude: 42.7714
-    longitude: 10.8514
-  series: "Advanced Course on Data Science & Machine Learning (ACDL)"
-
 - title: "International Semantics and Knowledge School (ISWS)"
   year: 2027
   id: isws27
@@ -2964,7 +2809,7 @@
   start: 2027-06-06
   end: 2027-06-12
   sub: ['KR', 'ML']
-  note: "Dates are tentative. Call for applications opens at the end of November 2026; applications expected to close at the end of February 2027."
+  note: "Dates are tentative; applications not yet open."
   description: "One-week school on semantics, knowledge graphs and knowledge engineering, formerly the International Semantic Web Research Summer School."
   location:
     latitude: 44.1475
@@ -3008,25 +2853,6 @@
     latitude: 41.3826
     longitude: 2.1771
   series: "Mediterranean Machine Learning (M2L) Summer School"
-
-- title: "LMH Oxford: Advanced AI - NLP and Large Language Models"
-  year: 2027
-  id: lmh_nlp27
-  full_name: "Advanced Artificial Intelligence and Machine Learning: Large Language Models and Natural Language Processing (LMH Oxford Summer Programmes 2027)"
-  link: "https://www.lmh.ox.ac.uk/study-here/lmh-summer-programmes/courses-and-dates/advanced-artificial-intelligence-and-machine-learning-large-language-models-and-natural-language"
-  deadline: "2027-05-03 23:59:59"
-  timezone: "Europe/London"
-  place: "Oxford, UK"
-  date: "August 9 - August 27, 2027"
-  start: 2027-08-09
-  end: 2027-08-27
-  sub: ['ML', 'NLP', 'GenAI']
-  note: "Residential or online. Rolling admissions; 25% and 50% fee scholarships."
-  email: "vacation.programmes@lmh.ox.ac.uk"
-  description: "Three-week course at Lady Margaret Hall, University of Oxford, on attention, transformers, large language models, prompting, RLHF and NLP applications."
-  location:
-    latitude: 51.7647
-    longitude: -1.2542
 
 - title: "ELIAS-ELLIS Winter School on Multimodal Learning"
   year: 2027
@@ -3098,7 +2924,7 @@
   start: 2027-03-08
   end: 2027-03-12
   sub: ['ML']
-  note: "Course fee about 1.2k CHF (660 CHF for University of Bern members) plus 900 CHF for room and board. 2 ECTS."
+  note: "Course fee about 1.2k CHF (660 CHF for students and University of Bern members) plus 900 CHF for room and board. 2 ECTS."
   email: "info.dsl@unibe.ch"
   description: "Hands-on winter school of the University of Bern Data Science Lab on machine learning foundations, neural networks in PyTorch and transfer learning."
   location:
@@ -3118,7 +2944,7 @@
   start: 2027-03-15
   end: 2027-03-19
   sub: ['NLP', 'GenAI', 'ML']
-  note: "Course fee about 1.2k CHF (660 CHF for University of Bern members) plus 900 CHF for room and board. 2 ECTS."
+  note: "Course fee about 1.2k CHF (660 CHF for students and University of Bern members) plus 900 CHF for room and board. 2 ECTS."
   email: "info.dsl@unibe.ch"
   description: "Hands-on winter school of the University of Bern Data Science Lab on LLMs, retrieval-augmented generation, agents and fine-tuning."
   location:
@@ -3188,14 +3014,14 @@
   id: deployaiws26
   full_name: "DeployAI 2026 Winter School on Deployable AI"
   link: "https://saide.iitrpr.ac.in/deployai"
-  deadline: "2026-11-20 23:59:59"
+  deadline: "2026-12-06 23:59:59"
   timezone: "Asia/Kolkata"
   place: "Rupnagar, India"
   date: "December 7 - December 22, 2026"
   start: 2026-12-07
   end: 2026-12-22
   sub: ['ML', 'GenAI', 'EML']
-  note: "Hybrid (online or on campus). Late registration until Nov 20th; on-campus seats limited."
+  note: "Hybrid (online or on campus). Final online deadline Dec 6th; on-campus seats limited."
   description: "Two-week winter school of the School of AI and Data Engineering at IIT Ropar on building and deploying AI systems, from deep learning and LLMs to MLOps."
   location:
     latitude: 30.9713
@@ -3210,35 +3036,16 @@
   deadline: TBA
   timezone: "Europe/Rome"
   place: "Rende, Italy"
-  date: "August 31 - September 8, 2027"
-  start: 2027-08-31
+  date: "September 1 - September 8, 2027"
+  start: 2027-09-01
   end: 2027-09-08
   sub: ['ML', 'KR']
-  note: "Dates from the school website; EurAI lists Sep 1st - 8th. Participant registration not yet open."
+  note: "Participant registration not yet open."
   description: "Summer school of the European Association for AI, held in 2027 at the University of Calabria."
   location:
     latitude: 39.3626
     longitude: 16.2257
   series: "European Summer School on Artificial Intelligence (ESSAI)"
-
-- title: "IEEE Latin American School on Computational Intelligence and Robotics"
-  year: 2026
-  id: ieeelascir26
-  full_name: "2026 IEEE Latin American School on Computational Intelligence and Robotics"
-  link: "https://events.vtools.ieee.org/m/562025"
-  deadline: "2026-11-25 06:00:00"
-  timezone: "UTC"
-  place: "Cuernavaca, Mexico"
-  date: "November 25 - November 28, 2026"
-  start: 2026-11-25
-  end: 2026-11-28
-  sub: ['ML', 'RO']
-  note: "Free. Register through IEEE vTools by Nov 25th."
-  description: "IEEE school on computational intelligence and robotics, co-sponsored by CENIDET."
-  location:
-    latitude: 18.9242
-    longitude: -99.2216
-  series: "IEEE Latin American School on Computational Intelligence and Robotics"
 
 - title: "Hamlyn Winter School on Surgical Imaging and Vision"
   year: 2026
@@ -3309,7 +3116,7 @@
   start: 2027-01-25
   end: 2027-01-28
   sub: ['Health', 'DS', 'ML']
-  note: "Free and online (Zoom). Registration opens soon."
+  note: "Free and online (Zoom). Registration open."
   description: "Four-day online winter school by the ORBIT hub at Duke University on real-world data analytics and AI in healthcare."
   series: "Duke ORBIT Winter School"
 
@@ -3318,14 +3125,14 @@
   id: wsdl27
   full_name: "Winter School on Deep Learning (WSDL 2027)"
   link: "https://sites.google.com/view/wsdl2027"
-  deadline: TBA
+  deadline: "2027-01-02 23:59:59"
   timezone: "Asia/Kolkata"
   place: "Online"
   date: "January 29 - March 7, 2027"
   start: 2027-01-29
   end: 2027-03-07
   sub: ['ML', 'CV', 'NLP']
-  note: "Online only, classes on Fridays to Sundays. Registration fee; registration opens soon."
+  note: "Online only, classes on Fridays to Sundays. Registration open until Jan 2nd (paid, non-refundable)."
   email: "wsdl@isical.ac.in"
   description: "Online winter school by the Indian Statistical Institute, Kolkata, from machine learning basics to deep learning for vision and NLP."
   series: "Winter School on Deep Learning (WSDL)"
@@ -3354,14 +3161,14 @@
   id: vicbiostat_cml27
   full_name: "ViCBiostat Summer School 2027: Causal Machine Learning: An Introduction"
   link: "https://www.vicbiostat.org.au/event/causal-machine-learning"
-  deadline: "2027-02-03 23:59:59"
+  deadline: TBA
   timezone: "Australia/Melbourne"
   place: "Melbourne, Australia"
   date: "February 10 - February 12, 2027"
   start: 2027-02-10
   end: 2027-02-12
   sub: ['ML', 'Health']
-  note: "Paid course, lower fee for students. In person or via Zoom; may close earlier if sold out."
+  note: "Paid course, lower fee for students. In person or via Zoom; refund cutoff Jan 29th, may close earlier if sold out."
   description: "Three-day course of the Victorian Centre for Biostatistics on causal inference with machine learning, with hands-on R sessions."
   location:
     latitude: -37.7964
@@ -3429,7 +3236,7 @@
 - title: "Nengo Summer School"
   year: 2027
   id: nengo27
-  full_name: "Nengo Summer School 2027 (10th edition)"
+  full_name: "Nengo Summer School 2027 (12th edition)"
   link: "https://www.nengo.ai/summer-school/"
   deadline: "2026-12-21 23:59:59"
   timezone: "America/Toronto"
@@ -3603,7 +3410,7 @@
   start: 2027-07-12
   end: 2027-07-16
   sub: ['Health', 'ML', 'DS']
-  note: "On site at UMCG. Registration not yet open."
+  note: "On site at UMCG (~24 places, ~375 EUR excl. accommodation). Registration open."
   description: "Summer school of the Graduate School of Medical Sciences at the University Medical Center Groningen on data science and AI for healthcare."
   location:
     latitude: 53.2221
@@ -3641,7 +3448,7 @@
   start: 2027-09-13
   end: 2027-09-17
   sub: ['RAI', 'HCI']
-  note: "Tuition 250 EUR, waived for PhD students and postdocs from Circle U. universities. 6 ECTS."
+  note: "Tuition 250 EUR, waived for PhD students and postdocs from Circle U. universities. 3 ECTS."
   description: "University of Pisa summer school on human-AI interaction, fairness, explainable AI and AI regulation."
   location:
     latitude: 43.7209
