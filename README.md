@@ -42,6 +42,7 @@ Title|Topics|Place|Deadline|Dates|Details
 -----|------|-----|--------|-----|-------
 Prob_AI Hub Winter School on Probabilistic AI|ML Theory, Machine Learning, Reinforcement Learning|Bristol, United Kingdom|Jul 09, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/probaihub27)|Jan 05 - Jan 08, 2027|[Details](https://awesome-mlss.com/summerschool/probaihub27)
 Northern Lights Deep Learning Winter School|Machine Learning, Generative AI, Computer Vision, Responsible AI|Tromsø, Norway|TBA <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/nldl27)|Jan 11 - Jan 15, 2027|[Details](https://awesome-mlss.com/summerschool/nldl27)
+CV4Ecology Workshop|Computer Vision, ML for Science, Machine Learning|Front Royal, Virginia, USA|Jun 13, 2026 <br>⏰ [Add to Calendar](https://awesome-mlss.com/summerschool/cv4ecology27)|Jan 13 - Jan 29, 2027|[Details](https://awesome-mlss.com/summerschool/cv4ecology27)
 <!-- UPCOMING:END -->
 
 ## Contributing Guide
